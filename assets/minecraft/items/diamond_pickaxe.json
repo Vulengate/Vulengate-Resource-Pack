@@ -391,6 +391,13 @@
           "type": "model",
           "model": "rpg_set/pickaxe"
         }
+      },
+      {
+        "threshold": 64,
+        "model": {
+          "type": "model",
+          "model": "toyshop_set/pickaxe"
+        }
       }
     ]
   }

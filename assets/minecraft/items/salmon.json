@@ -1,0 +1,145 @@
+{
+    "model": {
+        "type": "range_dispatch",
+        "property": "custom_model_data",
+        "fallback": {
+            "type": "model",
+            "model": "item/salmon"
+        },
+        "entries": [
+            {
+                "threshold": 14135,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/eel"
+                }
+            },
+            {
+                "threshold": 14136,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/manta_ray"
+                }
+            },
+            {
+                "threshold": 14137,
+                "model": {
+                    "type": "model",
+                    "model": "item/salmon"
+                }
+            },
+            {
+                "threshold": 14138,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/mackerel"
+                }
+            },
+            {
+                "threshold": 14139,
+                "model": {
+                    "type": "model",
+                    "model": "item/salmon"
+                }
+            },
+            {
+                "threshold": 14143,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/damselfish"
+                }
+            },
+            {
+                "threshold": 14144,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/frost_minnow"
+                }
+            },
+            {
+                "threshold": 14145,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/hemopiranha"
+                }
+            },
+            {
+                "threshold": 14146,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/neon_tetra"
+                }
+            },
+            {
+                "threshold": 14147,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/red_snapper"
+                }
+            },
+            {
+                "threshold": 14148,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/octopus"
+                }
+            },
+            {
+                "threshold": 14149,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/tiger_trout"
+                }
+            },
+            {
+                "threshold": 14150,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/midnight_squid"
+                }
+            },
+            {
+                "threshold": 14151,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/prismite"
+                }
+            },
+            {
+                "threshold": 14152,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/blue_jellyfish"
+                }
+            },
+            {
+                "threshold": 14153,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/red_jellyfish"
+                }
+            },
+            {
+                "threshold": 14154,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/pink_jellyfish"
+                }
+            },
+            {
+                "threshold": 14155,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/honeyfin"
+                }
+            },
+            {
+                "threshold": 14156,
+                "model": {
+                    "type": "model",
+                    "model": "item/salmon"
+                }
+            }
+        ]
+    }
+}

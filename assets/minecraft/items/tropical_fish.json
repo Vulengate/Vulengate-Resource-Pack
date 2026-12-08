@@ -734,6 +734,90 @@
                     "type": "model",
                     "model": "vulengate_fish/pot_of_goldfish"
                 }
+            },
+            {
+                "threshold": 14174,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/pyro_fishy"
+                }
+            },
+            {
+                "threshold": 14175,
+                "model": {
+                    "type": "model",
+                    "model": "vulengate_fish/pot_of_goldfish"
+                }
+            },
+            {
+                "threshold": 14176,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/purple_fish"
+                }
+            },
+            {
+                "threshold": 14177,
+                "model": {
+                    "type": "model",
+                    "model": "vulengate_fish/pot_of_goldfish"
+                }
+            },
+            {
+                "threshold": 14179,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/princess_fish"
+                }
+            },
+            {
+                "threshold": 14180,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/ancient_fish"
+                }
+            },
+            {
+                "threshold": 14181,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/grand_swordfish"
+                }
+            },
+            {
+                "threshold": 14182,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/great_fairy_fish"
+                }
+            },
+            {
+                "threshold": 14183,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/savage_shark"
+                }
+            },
+            {
+                "threshold": 14184,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/ghostfish"
+                }
+            },
+            {
+                "threshold": 14185,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/void_salmon"
+                }
+            },
+            {
+                "threshold": 14186,
+                "model": {
+                    "type": "model",
+                    "model": "vulengate_fish/pot_of_goldfish"
+                }
             }
         ]
     }

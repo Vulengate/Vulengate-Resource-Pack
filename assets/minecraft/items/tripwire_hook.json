@@ -307,6 +307,13 @@
           "type": "model",
           "model": "rpg_set/key"
         }
+      },
+      {
+        "threshold": 64,
+        "model": {
+          "type": "model",
+          "model": "toyshop_set/key"
+        }
       }
     ]
   }

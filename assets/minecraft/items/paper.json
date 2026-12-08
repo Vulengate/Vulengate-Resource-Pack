@@ -1219,6 +1219,20 @@
         }
       },
       {
+        "threshold": 2124,
+        "model": {
+          "type": "model",
+          "model": "toyshop_set/wings"
+        }
+      },
+      {
+        "threshold": 2125,
+        "model": {
+          "type": "model",
+          "model": "toyshop_set/trophy"
+        }
+      },
+      {
         "threshold": 3001,
         "model": {
           "type": "model",
@@ -1622,6 +1636,13 @@
         "model": {
           "type": "model",
           "model": "menu/rpgcrateart"
+        }
+      },
+      {
+        "threshold": 10021,
+        "model": {
+          "type": "model",
+          "model": "menu/toyshopcrateart"
         }
       },
       {

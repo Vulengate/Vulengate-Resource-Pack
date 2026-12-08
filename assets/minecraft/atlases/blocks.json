@@ -307,6 +307,11 @@
     },
     {
       "type": "directory",
+      "source": "rainbowfish",
+      "prefix": "rainbowfish/"
+    },
+    {
+      "type": "directory",
       "source": "safari_set",
       "prefix": "safari_set/"
     },
@@ -419,6 +424,11 @@
       "type": "directory",
       "source": "rpg_set",
       "prefix": "rpg_set/"
+    },
+    {
+      "type": "directory",
+      "source": "toyshop_set",
+      "prefix": "toyshop_set/"
     }
   ]
 }

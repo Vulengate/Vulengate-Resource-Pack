@@ -169,6 +169,244 @@
                 }
             },
             {
+                "threshold": 14101,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/tuna"
+                }
+            },
+            {
+                "threshold": 14102,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/piranha"
+                }
+            },
+            {
+                "threshold": 14103,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/koi"
+                }
+            },
+            {
+                "threshold": 14104,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/bass"
+                }
+            },
+            {
+                "threshold": 14105,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/random_fish"
+                }
+            },
+            {
+                "threshold": 14106,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/basic_fish"
+                }
+            },
+            {
+                "threshold": 14107,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/bubbly_fish"
+                }
+            },
+            {
+                "threshold": 14108,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/atlantic_cod"
+                }
+            },
+            {
+                "threshold": 14109,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/shrimp"
+                }
+            },
+            {
+                "threshold": 14110,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/chaos_fish"
+                }
+            },
+            {
+                "threshold": 14111,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/angelfish"
+                }
+            },
+            {
+                "threshold": 14112,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/catfish"
+                }
+            },
+            {
+                "threshold": 14113,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/pike"
+                }
+            },
+            {
+                "threshold": 14114,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/nuptuna"
+                }
+            },
+            {
+                "threshold": 14115,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/red_mullet"
+                }
+            },
+            {
+                "threshold": 14116,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/sardine"
+                }
+            },
+            {
+                "threshold": 14117,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/bream"
+                }
+            },
+            {
+                "threshold": 14118,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/sunfish"
+                }
+            },
+            {
+                "threshold": 14119,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/squid"
+                }
+            },
+            {
+                "threshold": 14120,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/blackfin_tuna"
+                }
+            },
+            {
+                "threshold": 14121,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/glacierfish"
+                }
+            },
+            {
+                "threshold": 14122,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/slimejack"
+                }
+            },
+            {
+                "threshold": 14123,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/lingcod"
+                }
+            },
+            {
+                "threshold": 14124,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/sturgeon"
+                }
+            },
+            {
+                "threshold": 14125,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/stonefish"
+                }
+            },
+            {
+                "threshold": 14126,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/herring"
+                }
+            },
+            {
+                "threshold": 14127,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/perch"
+                }
+            },
+            {
+                "threshold": 14128,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/ice_pip"
+                }
+            },
+            {
+                "threshold": 14129,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/halibut"
+                }
+            },
+            {
+                "threshold": 14130,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/mud_shark"
+                }
+            },
+            {
+                "threshold": 14131,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/greengill"
+                }
+            },
+            {
+                "threshold": 14132,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/ordon_catfish"
+                }
+            },
+            {
+                "threshold": 14133,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/seabass"
+                }
+            },
+            {
+                "threshold": 14134,
+                "model": {
+                    "type": "model",
+                    "model": "fishing_pack/crimson_bubblefish"
+                }
+            },
+            {
                 "threshold": 20000,
                 "model": {
                     "type": "model",

@@ -1,0 +1,138 @@
+{
+    "model": {
+        "type": "range_dispatch",
+        "property": "custom_model_data",
+        "fallback": {
+            "type": "model",
+            "model": "item/pufferfish"
+        },
+        "entries": [
+            {
+                "threshold": 14156,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/shark"
+                }
+            },
+            {
+                "threshold": 14157,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/angler_fish"
+                }
+            },
+            {
+                "threshold": 14158,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/viper_fish"
+                }
+            },
+            {
+                "threshold": 14159,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/tiger_fish"
+                }
+            },
+            {
+                "threshold": 14160,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/dinomite_fish"
+                }
+            },
+            {
+                "threshold": 14161,
+                "model": {
+                    "type": "model",
+                    "model": "item/pufferfish"
+                }
+            },
+            {
+                "threshold": 14163,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/ebonkoi"
+                }
+            },
+            {
+                "threshold": 14164,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/flarefin_koi"
+                }
+            },
+            {
+                "threshold": 14165,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/mudcrab"
+                }
+            },
+            {
+                "threshold": 14166,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/colossal_catfish"
+                }
+            },
+            {
+                "threshold": 14167,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/mooranha"
+                }
+            },
+            {
+                "threshold": 14168,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/bashful_angler"
+                }
+            },
+            {
+                "threshold": 14169,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/fairy_fish"
+                }
+            },
+            {
+                "threshold": 14170,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/lava_eel"
+                }
+            },
+            {
+                "threshold": 14171,
+                "model": {
+                    "type": "model",
+                    "model": "item/pufferfish"
+                }
+            },
+            {
+                "threshold": 14172,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/screaming_goat_fish"
+                }
+            },
+            {
+                "threshold": 14173,
+                "model": {
+                    "type": "model",
+                    "model": "rainbowfish/black_bean_fish"
+                }
+            },
+            {
+                "threshold": 14174,
+                "model": {
+                    "type": "model",
+                    "model": "item/pufferfish"
+                }
+            }
+        ]
+    }
+}

@@ -115,6 +115,10 @@
 		{"type": "bitmap", "file": "menu/bosskillmessages.png","ascent": 19,"height": 120,"chars": ["\uE205"]},
 		{"type": "bitmap", "file": "menu/bossleaderboard.png","ascent": 24,"height": 143,"chars": ["\uE206"]},
 		{"type": "bitmap", "file": "menu/bosshard2.png","ascent": 24,"height": 143,"chars": ["\uE207"]},
-		{"type": "bitmap", "file": "menu/anniversaryevent.png","ascent": 19,"height": 85,"chars": ["\uE400"]}
+		{"type": "bitmap", "file": "menu/anniversaryevent.png","ascent": 19,"height": 85,"chars": ["\uE400"]},
+		{"type": "bitmap", "file": "menu/codex_overview.png","ascent": 13,"height": 222,"chars": ["\uE3C0"]},
+		{"type": "bitmap", "file": "menu/codex_tier.png","ascent": 13,"height": 222,"chars": ["\uE3C1"]},
+		{"type": "bitmap", "file": "menu/codex_monthly.png","ascent": 13,"height": 222,"chars": ["\uE3C2"]},
+		{"type": "space", "advances": {"\uE3C3": -8, "\uE3C4": -169}}
     ]
 }

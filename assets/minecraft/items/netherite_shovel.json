@@ -272,6 +272,13 @@
           "type": "model",
           "model": "paranormal_set/shovel"
         }
+      },
+      {
+        "threshold": 64,
+        "model": {
+          "type": "model",
+          "model": "toyshop_set/shovel"
+        }
       }
     ]
   }

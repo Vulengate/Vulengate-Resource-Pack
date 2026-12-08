@@ -379,6 +379,13 @@
         }
       },
       {
+        "threshold": 64,
+        "model": {
+          "type": "model",
+          "model": "toyshop_set/sword"
+        }
+      },
+      {
         "threshold": 3001,
         "model": {
           "type": "model",
