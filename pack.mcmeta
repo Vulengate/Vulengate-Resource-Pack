@@ -2,8 +2,8 @@
   "pack": {
     "min_format": 88,
     "max_format": [
-      97,
-      1
+      104,
+      0
     ],
     "description": "Official Vulengate Resource Pack"
   },
@@ -18,6 +18,17 @@
         "max_format": [
           97,
           1
+        ]
+      },
+      {
+        "directory": "compat_26_4",
+        "min_format": [
+          104,
+          0
+        ],
+        "max_format": [
+          104,
+          0
         ]
       }
     ]
