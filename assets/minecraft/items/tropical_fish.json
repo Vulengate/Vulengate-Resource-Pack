@@ -715,6 +715,20 @@
                 }
             },
             {
+                "threshold": 1103,
+                "model": {
+                    "type": "model",
+                    "model": "vulengate_fish/toy_boat"
+                }
+            },
+            {
+                "threshold": 1104,
+                "model": {
+                    "type": "model",
+                    "model": "vulengate_fish/festive_fish"
+                }
+            },
+            {
                 "threshold": 2001,
                 "model": {
                     "type": "model",
