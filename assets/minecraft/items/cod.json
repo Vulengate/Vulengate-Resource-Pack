@@ -914,7 +914,7 @@
                 "threshold": 20072,
                 "model": {
                     "type": "model",
-                    "model": "vulengate_fish/henchmanatee"
+                    "model": "vulengate_fish/hench_manatee"
                 }
             },
             {
@@ -1268,24 +1268,5 @@
                 }
             }
         ]
-    },
-    "display": {
-        "head": {
-            "rotation": [
-                0,
-                90,
-                -60
-            ],
-            "translation": [
-                -7,
-                -4,
-                -7
-            ],
-            "scale": [
-                0.8,
-                0.8,
-                0.8
-            ]
-        }
     }
 }

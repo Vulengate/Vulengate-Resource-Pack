@@ -3,7 +3,7 @@
 	"credit": "Made with Blockbench",
 	"textures": {
 		"1": "jeqo/battlepass/bps10trophy",
-		"particle": "boss_sets/defender/trophyold"
+		"particle": "jeqo/battlepass/bps10trophy"
 	},
 	"elements": [
 		{
