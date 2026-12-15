@@ -122,6 +122,8 @@
 		{"type": "bitmap", "file": "menu/codex_categories.png","ascent": 13,"height": 222,"chars": ["\uE3C5"]},
 		{"type": "bitmap", "file": "menu/codex_insect_overview.png","ascent": 13,"height": 222,"chars": ["\uE3C6"]},
 		{"type": "bitmap", "file": "menu/codex_insect_page.png","ascent": 13,"height": 222,"chars": ["\uE3C7"]},
+		{"type": "bitmap", "file": "menu/skintokens_main.png","ascent": 13,"height": 222,"chars": ["\uE3C8"]},
+		{"type": "bitmap", "file": "menu/skintokens_confirm.png","ascent": 13,"height": 168,"chars": ["\uE3C9"]},
 		{"type": "space", "advances": {"\uE3C3": -8, "\uE3C4": -169}}
     ]
 }
