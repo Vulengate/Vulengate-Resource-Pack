@@ -1485,6 +1485,13 @@
         }
       },
       {
+        "threshold": 5014,
+        "model": {
+          "type": "model",
+          "model": "menu/menumid"
+        }
+      },
+      {
         "threshold": 9999,
         "model": {
           "type": "model",

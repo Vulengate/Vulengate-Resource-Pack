@@ -124,6 +124,11 @@
 		{"type": "bitmap", "file": "menu/codex_insect_page.png","ascent": 13,"height": 222,"chars": ["\uE3C7"]},
 		{"type": "bitmap", "file": "menu/skintokens_main.png","ascent": 13,"height": 222,"chars": ["\uE3C8"]},
 		{"type": "bitmap", "file": "menu/skintokens_confirm.png","ascent": 13,"height": 168,"chars": ["\uE3C9"]},
+		{"type": "bitmap", "file": "menu/friends_list.png","ascent": 13,"height": 222,"chars": ["\uE3CC"]},
+		{"type": "bitmap", "file": "menu/friends_settings.png","ascent": 13,"height": 168,"chars": ["\uE3CD"]},
+		{"type": "bitmap", "file": "menu/friends_confirm.png","ascent": 13,"height": 168,"chars": ["\uE3CE"]},
+		{"type": "bitmap", "file": "menu/friends_requests.png","ascent": 13,"height": 222,"chars": ["\uE3CF"]},
+		{"type": "bitmap", "file": "menu/friends_blocked.png","ascent": 13,"height": 222,"chars": ["\uE3D0"]},
 		{"type": "space", "advances": {"\uE3C3": -8, "\uE3C4": -169}}
     ]
 }
