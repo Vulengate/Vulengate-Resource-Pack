@@ -24,9 +24,9 @@ jobs:
       - name: Generate version name
         id: version
         run: |
-          read -r year month day hour minute <<< "$(date -u '+%Y %m %d %H %M')"
+          read -r year month day_of_month hour minute <<< "$(date -u '+%Y %m %d %H %M')"
           minute_of_day=$((10#$hour * 60 + 10#$minute))
-          print "$year"-"$month"-"$day"-"$minute_of_day" >> "$GITHUB_OUTPUT"
+          printf 'name=%s-%s-%s-%04d\n' "$year" "$month" "$day_of_month" "$minute_of_day" >> "$GITHUB_OUTPUT"
 
       # Build a ZIP file Minecraft can use
       - name: Create ZIP
