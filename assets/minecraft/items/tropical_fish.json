@@ -729,6 +729,13 @@
                 }
             },
             {
+                "threshold": 1105,
+                "model": {
+                    "type": "model",
+                    "model": "vulengate_fish/aurora_jelly"
+                }
+            },
+            {
                 "threshold": 2001,
                 "model": {
                     "type": "model",
