@@ -1,0 +1,50 @@
+name: Build Resource Pack v2
+
+# Controls when the workflow will run
+on:
+  push:
+    branches:
+      - '**'
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      # Checkout
+      - name: Checkout commit
+        uses: actions/checkout@v4
+
+      # Work out the name: year-day of year-minute of day (UTC)
+      - name: Generate version name
+        id: version
+        run: |
+          read -r year month day hour minute <<< "$(date -u '+%Y %m %d %H %M')"
+          minute_of_day=$((10#$hour * 60 + 10#$minute))
+          printf 'name=%s-%s-%04d\n' "$year" "$month" "$day" "$minute_of_day" >> "$GITHUB_OUTPUT"
+
+      # Build a ZIP file Minecraft can use
+      - name: Create ZIP
+        run: |
+          mkdir pack
+          git archive HEAD | tar -x -C pack
+          find pack -depth -name '.*' -exec rm -rf {} +
+          cd pack
+          zip -r ../${{ steps.version.outputs.name }}.zip .
+
+      # Add the Minecraft-usable zip to a release
+      - name: Create/Update Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.version.outputs.name }}
+          name: ${{ steps.version.outputs.name }}
+          target_commitish: ${{ github.sha }}
+          prerelease: true
+          make_latest: false
+          files: ${{ steps.version.outputs.name }}.zip
+          fail_on_unmatched_files: true
