@@ -1,4 +1,4 @@
-name: Build Resource Pack v2
+name: Build Resource Pack
 
 # Controls when the workflow will run
 on:
@@ -26,7 +26,7 @@ jobs:
         run: |
           read -r year month day hour minute <<< "$(date -u '+%Y %m %d %H %M')"
           minute_of_day=$((10#$hour * 60 + 10#$minute))
-          printf 'name=%s-%s-%04d\n' "$year" "$month" "$day" "$minute_of_day" >> "$GITHUB_OUTPUT"
+          printf "$year" "$month" "$day" "$minute_of_day" >> "$GITHUB_OUTPUT"
 
       # Build a ZIP file Minecraft can use
       - name: Create ZIP
