@@ -41,7 +41,6 @@ jobs:
       - name: Create/Update Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: ${{ steps.version.outputs.name }}
           name: ${{ steps.version.outputs.name }}
           target_commitish: ${{ github.sha }}
           prerelease: true
