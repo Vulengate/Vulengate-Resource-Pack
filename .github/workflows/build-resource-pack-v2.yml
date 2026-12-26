@@ -1,4 +1,4 @@
-name: Build Resource Pack
+name: Build Resource Pack v2
 
 # Controls when the workflow will run
 on:
@@ -41,8 +41,8 @@ jobs:
       - name: Create/Update Release
         uses: softprops/action-gh-release@v2
         with:
-          name: ${{ steps.version.outputs.name }}
-          tag_name: autobuild
+          name: autobuild ${{ steps.version.outputs.name }}
+          tag_name: ${{ steps.version.outputs.name }}
           target_commitish: ${{ github.sha }}
           prerelease: true
           make_latest: false
