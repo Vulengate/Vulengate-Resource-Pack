@@ -7,27 +7,251 @@
       "model": "minecraft:item/ink_sac"
     },
     "entries": [
-      { "threshold": 1, "model": { "type": "model", "model": "littleroom_bugpack/bugnet" }},
-      { "threshold": 2, "model": { "type": "model", "model": "littleroom_bugpack/ant" }},
-      { "threshold": 3, "model": { "type": "model", "model": "littleroom_bugpack/butterfly_blue" }},
-      { "threshold": 4, "model": { "type": "model", "model": "littleroom_bugpack/butterfly_indigo" }},
-      { "threshold": 5, "model": { "type": "model", "model": "littleroom_bugpack/butterfly_red" }},
-      { "threshold": 6, "model": { "type": "model", "model": "littleroom_bugpack/butterfly_violet" }},
-      { "threshold": 7, "model": { "type": "model", "model": "littleroom_bugpack/butterfly_white" }},
-      { "threshold": 8, "model": { "type": "model", "model": "littleroom_bugpack/butterfly_yellow" }},
-      { "threshold": 9, "model": { "type": "model", "model": "littleroom_bugpack/praying_mantis" }},
-      { "threshold": 10, "model": { "type": "model", "model": "littleroom_bugpack/firefly" }},
-      { "threshold": 11, "model": { "type": "model", "model": "littleroom_bugpack/dung_beetle" }},
-      { "threshold": 12, "model": { "type": "model", "model": "littleroom_bugpack/snail" }},
-      { "threshold": 13, "model": { "type": "model", "model": "littleroom_bugpack/ladybug" }},
-      { "threshold": 14, "model": { "type": "model", "model": "littleroom_bugpack/moth_atlas" }},
-      { "threshold": 15, "model": { "type": "model", "model": "littleroom_bugpack/tarantula" }},
-      { "threshold": 16, "model": { "type": "model", "model": "littleroom_bugpack/worm" }},
-      { "threshold": 17, "model": { "type": "model", "model": "littleroom_bugpack/pillbug" }},
-      { "threshold": 18, "model": { "type": "model", "model": "littleroom_bugpack/centipede" }},
-	  { "threshold": 19, "model": { "type": "model", "model": "littleroom_bugpack/herculesbeetle" }},
-	  { "threshold": 20, "model": { "type": "model", "model": "littleroom_bugpack/prismatic_lacewing" }},
-	  { "threshold": 21, "model": { "type": "model", "model": "littleroom_bugpack/butterfly_monarch" }}
+      {
+        "threshold": 1,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/bugnet"
+        }
+      },
+      {
+        "threshold": 2,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/ant"
+        }
+      },
+      {
+        "threshold": 3,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/butterfly_blue"
+        }
+      },
+      {
+        "threshold": 4,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/butterfly_indigo"
+        }
+      },
+      {
+        "threshold": 5,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/butterfly_red"
+        }
+      },
+      {
+        "threshold": 6,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/butterfly_violet"
+        }
+      },
+      {
+        "threshold": 7,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/butterfly_white"
+        }
+      },
+      {
+        "threshold": 8,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/butterfly_yellow"
+        }
+      },
+      {
+        "threshold": 9,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/praying_mantis"
+        }
+      },
+      {
+        "threshold": 10,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/firefly"
+        }
+      },
+      {
+        "threshold": 11,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/dung_beetle"
+        }
+      },
+      {
+        "threshold": 12,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/snail"
+        }
+      },
+      {
+        "threshold": 13,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/ladybug"
+        }
+      },
+      {
+        "threshold": 14,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/moth_atlas"
+        }
+      },
+      {
+        "threshold": 15,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/tarantula"
+        }
+      },
+      {
+        "threshold": 16,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/worm"
+        }
+      },
+      {
+        "threshold": 17,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/pillbug"
+        }
+      },
+      {
+        "threshold": 18,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/centipede"
+        }
+      },
+      {
+        "threshold": 19,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/herculesbeetle"
+        }
+      },
+      {
+        "threshold": 20,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/prismatic_lacewing"
+        }
+      },
+      {
+        "threshold": 21,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/butterfly_monarch"
+        }
+      },
+      {
+        "threshold": 22,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/luna_moth"
+        }
+      },
+      {
+        "threshold": 23,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/deaths_head_hawkmoth"
+        }
+      },
+      {
+        "threshold": 24,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/rosy_maple_moth"
+        }
+      },
+      {
+        "threshold": 25,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/rhinoceros_beetle"
+        }
+      },
+      {
+        "threshold": 26,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/actaeon_beetle"
+        }
+      },
+      {
+        "threshold": 27,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/queensland_leaf_insect"
+        }
+      },
+      {
+        "threshold": 28,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/titan_stick_insect"
+        }
+      },
+      {
+        "threshold": 29,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/spicebush_caterpillar"
+        }
+      },
+      {
+        "threshold": 30,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/woolly_bear_caterpillar"
+        }
+      },
+      {
+        "threshold": 31,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/slaty_skimmer"
+        }
+      },
+      {
+        "threshold": 32,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/twelve_spotted_skimmer"
+        }
+      },
+      {
+        "threshold": 33,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/wasp"
+        }
+      },
+      {
+        "threshold": 34,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/field_cricket"
+        }
+      },
+      {
+        "threshold": 35,
+        "model": {
+          "type": "model",
+          "model": "littleroom_bugpack/grasshopper"
+        }
+      }
     ]
   }
 }

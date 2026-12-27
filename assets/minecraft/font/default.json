@@ -129,6 +129,9 @@
 		{"type": "bitmap", "file": "menu/friends_confirm.png","ascent": 13,"height": 168,"chars": ["\uE3CE"]},
 		{"type": "bitmap", "file": "menu/friends_requests.png","ascent": 13,"height": 222,"chars": ["\uE3CF"]},
 		{"type": "bitmap", "file": "menu/friends_blocked.png","ascent": 13,"height": 222,"chars": ["\uE3D0"]},
+		{"type": "bitmap", "file": "menu/tutorial_path.png","ascent": 13,"height": 222,"chars": ["\uE3CB"]},
+		{"type": "bitmap", "file": "menu/main_menu.png","ascent": 13,"height": 222,"chars": ["\uE3D1"]},
+		{"type": "bitmap", "file": "menu/main_menu_page.png","ascent": 13,"height": 222,"chars": ["\uE3D2"]},
 		{"type": "space", "advances": {"\uE3C3": -8, "\uE3C4": -169}}
     ]
 }
