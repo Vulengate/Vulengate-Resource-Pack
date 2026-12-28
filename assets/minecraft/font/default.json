@@ -132,6 +132,13 @@
 		{"type": "bitmap", "file": "menu/tutorial_path.png","ascent": 13,"height": 222,"chars": ["\uE3CB"]},
 		{"type": "bitmap", "file": "menu/main_menu.png","ascent": 13,"height": 222,"chars": ["\uE3D1"]},
 		{"type": "bitmap", "file": "menu/main_menu_page.png","ascent": 13,"height": 222,"chars": ["\uE3D2"]},
+		{"type": "bitmap", "file": "menu/main_menu_travel.png","ascent": 13,"height": 222,"chars": ["\uE3D3"]},
+		{"type": "bitmap", "file": "menu/main_menu_activities.png","ascent": 13,"height": 222,"chars": ["\uE3D4"]},
+		{"type": "bitmap", "file": "menu/main_menu_rewards.png","ascent": 13,"height": 222,"chars": ["\uE3D5"]},
+		{"type": "bitmap", "file": "menu/main_menu_shops.png","ascent": 13,"height": 222,"chars": ["\uE3D6"]},
+		{"type": "bitmap", "file": "menu/main_menu_cosmetics.png","ascent": 13,"height": 222,"chars": ["\uE3D7"]},
+		{"type": "bitmap", "file": "menu/main_menu_social.png","ascent": 13,"height": 222,"chars": ["\uE3D8"]},
+		{"type": "bitmap", "file": "menu/main_menu_help.png","ascent": 13,"height": 222,"chars": ["\uE3D9"]},
 		{"type": "space", "advances": {"\uE3C3": -8, "\uE3C4": -169}}
     ]
 }
