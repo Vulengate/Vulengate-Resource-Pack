@@ -1,0 +1,1 @@
+{"gui_light": "front", "textures": {"0": "vulengate:item/locked/dark", "particle": "vulengate:item/locked/dark"}, "elements": [{"from": [-16, 20, 8], "to": [-8, 28, 8], "faces": {"south": {"uv": [0, 0, 16, 16], "texture": "#0"}}}], "display": {"gui": {"translation": [40, -32, -40], "scale": [2, 2, 2]}}}
