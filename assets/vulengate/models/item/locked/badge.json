@@ -1,1 +1,1 @@
-{"parent": "minecraft:item/generated", "gui_light": "front", "textures": {"layer0": "vulengate:item/locked/badge"}, "display": {"gui": {"translation": [0, 0, 40]}}}
+{"gui_light": "front", "textures": {"0": "vulengate:item/locked/badge", "particle": "vulengate:item/locked/badge"}, "elements": [{"from": [9, 0, 8], "to": [16, 8, 8], "rotation": {"origin": [8, 8, 8], "x": 29, "y": 32, "z": 0}, "faces": {"south": {"uv": [9, 8, 16, 16], "texture": "#0"}}}], "display": {"gui": {"rotation": [-29, -32, 0], "translation": [0, 0, 40]}}}
