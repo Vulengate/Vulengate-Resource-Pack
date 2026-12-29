@@ -1,0 +1,45 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "8": 256,
+        "7": 128,
+        "6": 64,
+        "5": 32,
+        "4": 16,
+        "3": 8,
+        "2": 4,
+        "1": 2,
+        "0": 1
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "vulengate:font/chat_games/sign.png",
+      "height": 18,
+      "ascent": 17,
+      "chars": [
+        "s"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "vulengate:font/chat_games/line.png",
+      "height": 5,
+      "ascent": 5,
+      "chars": [
+        "t"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "vulengate:font/chat_games/line.png",
+      "height": 5,
+      "ascent": 4,
+      "chars": [
+        "b"
+      ]
+    }
+  ]
+}
