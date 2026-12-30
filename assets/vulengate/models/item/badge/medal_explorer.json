@@ -1,0 +1,33 @@
+{
+ "gui_light": "front",
+ "textures": {
+  "0": "vulengate:item/badges",
+  "particle": "#0"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    -5,
+    8.1
+   ],
+   "to": [
+    16,
+    11,
+    8.1
+   ],
+   "shade": false,
+   "faces": {
+    "south": {
+     "uv": [
+      11.0625,
+      2.0,
+      12.0625,
+      3.0
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ]
+}
