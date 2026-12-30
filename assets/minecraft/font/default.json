@@ -141,6 +141,8 @@
 		{"type": "bitmap", "file": "menu/main_menu_help.png","ascent": 13,"height": 222,"chars": ["\uE3D9"]},
 		{"type": "bitmap", "file": "menu/help_basics.png","ascent": 13,"height": 222,"chars": ["\uE3DA"]},
 		{"type": "bitmap", "file": "menu/help_things.png","ascent": 13,"height": 222,"chars": ["\uE3DB"]},
-		{"type": "space", "advances": {"\uE3C3": -16, "\uE3C4": -177}}
-    ]
+		{"type": "space", "advances": {"\uE3C3": -16, "\uE3C4": -177}},
+    {"type": "bitmap", "file": "menu/main_menu_settings.png", "ascent": 13, "height": 222, "chars": ["\ue3dc"]},
+    {"type": "space", "advances": {"\ue3e0": 1, "\ue3e1": 2, "\ue3e2": 4, "\ue3e3": 8, "\ue3e4": 16, "\ue3e5": 32, "\ue3e6": 64, "\ue3e7": 128, "\ue3e8": -1, "\ue3e9": -2, "\ue3ea": -4, "\ue3eb": -8, "\ue3ec": -16, "\ue3ed": -32, "\ue3ee": -64, "\ue3ef": -128}}
+  ]
 }
