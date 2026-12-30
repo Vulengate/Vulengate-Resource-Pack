@@ -1,0 +1,114 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    " ": 4,
+    "\ue030": -1,
+    "\ue040": 1,
+    "\ue031": -2,
+    "\ue041": 2,
+    "\ue032": -4,
+    "\ue042": 4,
+    "\ue033": -8,
+    "\ue043": 8,
+    "\ue034": -16,
+    "\ue044": 16,
+    "\ue035": -32,
+    "\ue045": 32,
+    "\ue036": -64,
+    "\ue046": 64,
+    "\ue037": -128,
+    "\ue047": 128,
+    "\ue038": -256,
+    "\ue048": 256
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "vulengate:font/profile/box_1.png",
+   "height": 14,
+   "ascent": -25,
+   "chars": [
+    "\ue020"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "vulengate:font/profile/box_2.png",
+   "height": 14,
+   "ascent": -25,
+   "chars": [
+    "\ue021"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "vulengate:font/profile/box_4.png",
+   "height": 14,
+   "ascent": -25,
+   "chars": [
+    "\ue022"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "vulengate:font/profile/box_8.png",
+   "height": 14,
+   "ascent": -25,
+   "chars": [
+    "\ue023"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "vulengate:font/profile/box_16.png",
+   "height": 14,
+   "ascent": -25,
+   "chars": [
+    "\ue024"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "vulengate:font/profile/box_32.png",
+   "height": 14,
+   "ascent": -25,
+   "chars": [
+    "\ue025"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "vulengate:font/profile/box_64.png",
+   "height": 14,
+   "ascent": -25,
+   "chars": [
+    "\ue026"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "vulengate:font/profile/box_128.png",
+   "height": 14,
+   "ascent": -25,
+   "chars": [
+    "\ue027"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "vulengate:font/profile/letters.png",
+   "height": 8,
+   "ascent": -28,
+   "chars": [
+    "\u0000!\"#$%&'()*+,-./",
+    "0123456789:;<=>?",
+    "@ABCDEFGHIJKLMNO",
+    "PQRSTUVWXYZ[\\]^_",
+    "`abcdefghijklmno",
+    "pqrstuvwxyz{|}~\u0000"
+   ]
+  }
+ ]
+}
