@@ -1,0 +1,58 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    " ": 4,
+    "\ue030": -1,
+    "\ue040": 1,
+    "\ue031": -2,
+    "\ue041": 2,
+    "\ue032": -4,
+    "\ue042": 4,
+    "\ue033": -8,
+    "\ue043": 8,
+    "\ue034": -16,
+    "\ue044": 16,
+    "\ue035": -32,
+    "\ue045": 32,
+    "\ue036": -64,
+    "\ue046": 64,
+    "\ue037": -128,
+    "\ue047": 128,
+    "\ue038": -256,
+    "\ue048": 256
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "vulengate:font/profile/backgrounds_menu.png",
+   "height": 101,
+   "ascent": 13,
+   "chars": [
+    "\ue000"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "vulengate:font/profile/selected.png",
+   "height": 32,
+   "ascent": -8,
+   "chars": [
+    "\ue010"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "vulengate:font/profile/thumbs.png",
+   "height": 30,
+   "ascent": -9,
+   "chars": [
+    "\ue100",
+    "\ue101",
+    "\ue102",
+    "\ue120"
+   ]
+  }
+ ]
+}

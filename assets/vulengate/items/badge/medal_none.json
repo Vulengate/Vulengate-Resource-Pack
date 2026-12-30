@@ -1,0 +1,12 @@
+{
+ "model": {
+  "type": "minecraft:composite",
+  "models": [
+   {
+    "type": "minecraft:model",
+    "model": "vulengate:item/badge/ribbon_none"
+   }
+  ]
+ },
+ "oversized_in_gui": true
+}

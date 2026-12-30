@@ -1,0 +1,122 @@
+{
+ "model": {
+  "type": "minecraft:composite",
+  "models": [
+   {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+     {
+      "when": "common",
+      "model": {
+       "type": "minecraft:model",
+       "model": "vulengate:item/badge/edge_common"
+      }
+     },
+     {
+      "when": "locked_common",
+      "model": {
+       "type": "minecraft:model",
+       "model": "vulengate:item/badge/edge_locked_common"
+      }
+     },
+     {
+      "when": "rare",
+      "model": {
+       "type": "minecraft:model",
+       "model": "vulengate:item/badge/edge_rare"
+      }
+     },
+     {
+      "when": "locked_rare",
+      "model": {
+       "type": "minecraft:model",
+       "model": "vulengate:item/badge/edge_locked_rare"
+      }
+     },
+     {
+      "when": "epic",
+      "model": {
+       "type": "minecraft:model",
+       "model": "vulengate:item/badge/edge_epic"
+      }
+     },
+     {
+      "when": "locked_epic",
+      "model": {
+       "type": "minecraft:model",
+       "model": "vulengate:item/badge/edge_locked_epic"
+      }
+     },
+     {
+      "when": "legendary",
+      "model": {
+       "type": "minecraft:model",
+       "model": "vulengate:item/badge/edge_legendary"
+      }
+     },
+     {
+      "when": "locked_legendary",
+      "model": {
+       "type": "minecraft:model",
+       "model": "vulengate:item/badge/edge_locked_legendary"
+      }
+     }
+    ],
+    "fallback": {
+     "type": "minecraft:model",
+     "model": "vulengate:item/badge/edge_common"
+    }
+   },
+   {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+     {
+      "when": [
+       "locked_common",
+       "locked_rare",
+       "locked_epic",
+       "locked_legendary"
+      ],
+      "model": {
+       "type": "minecraft:model",
+       "model": "vulengate:item/badge/trophy_hall_gray"
+      }
+     }
+    ],
+    "fallback": {
+     "type": "minecraft:model",
+     "model": "vulengate:item/badge/trophy_hall"
+    }
+   },
+   {
+    "type": "minecraft:condition",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "on_true": {
+     "type": "minecraft:model",
+     "model": "vulengate:item/badge/tick"
+    },
+    "on_false": {
+     "type": "minecraft:empty"
+    }
+   },
+   {
+    "type": "minecraft:condition",
+    "property": "minecraft:custom_model_data",
+    "index": 1,
+    "on_true": {
+     "type": "minecraft:model",
+     "model": "vulengate:item/badge/present"
+    },
+    "on_false": {
+     "type": "minecraft:empty"
+    }
+   }
+  ]
+ },
+ "oversized_in_gui": true
+}
