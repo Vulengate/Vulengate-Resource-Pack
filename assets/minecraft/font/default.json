@@ -139,6 +139,8 @@
 		{"type": "bitmap", "file": "menu/main_menu_cosmetics.png","ascent": 13,"height": 222,"chars": ["\uE3D7"]},
 		{"type": "bitmap", "file": "menu/main_menu_social.png","ascent": 13,"height": 222,"chars": ["\uE3D8"]},
 		{"type": "bitmap", "file": "menu/main_menu_help.png","ascent": 13,"height": 222,"chars": ["\uE3D9"]},
-		{"type": "space", "advances": {"\uE3C3": -8, "\uE3C4": -169}}
+		{"type": "bitmap", "file": "menu/help_basics.png","ascent": 13,"height": 222,"chars": ["\uE3DA"]},
+		{"type": "bitmap", "file": "menu/help_things.png","ascent": 13,"height": 222,"chars": ["\uE3DB"]},
+		{"type": "space", "advances": {"\uE3C3": -16, "\uE3C4": -177}}
     ]
 }

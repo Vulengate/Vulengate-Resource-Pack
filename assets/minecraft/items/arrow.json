@@ -1,0 +1,33 @@
+{
+ "model": {
+  "type": "minecraft:range_dispatch",
+  "property": "minecraft:custom_model_data",
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "minecraft:item/arrow"
+  },
+  "entries": [
+   {
+    "threshold": 5015,
+    "model": {
+     "type": "minecraft:model",
+     "model": "vulengate:item/iconic/utils/arrow_back"
+    }
+   },
+   {
+    "threshold": 5016,
+    "model": {
+     "type": "minecraft:model",
+     "model": "vulengate:item/iconic/utils/arrow_left"
+    }
+   },
+   {
+    "threshold": 5017,
+    "model": {
+     "type": "minecraft:model",
+     "model": "vulengate:item/iconic/utils/arrow_right"
+    }
+   }
+  ]
+ }
+}
