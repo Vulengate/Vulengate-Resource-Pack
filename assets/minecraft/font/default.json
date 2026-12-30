@@ -185,6 +185,9 @@
     {"type": "bitmap", "file": "menu/wood/wardrobe_hats_last.png", "ascent": 13, "height": 222, "chars": ["\ue344"]},
     {"type": "bitmap", "file": "menu/wood/wardrobe_backpacks.png", "ascent": 13, "height": 222, "chars": ["\ue345"]},
     {"type": "bitmap", "file": "menu/wood/wardrobe_hands.png", "ascent": 13, "height": 222, "chars": ["\ue346"]},
-    {"type": "bitmap", "file": "menu/wood/wardrobe_balloons.png", "ascent": 13, "height": 222, "chars": ["\ue347"]}
+    {"type": "bitmap", "file": "menu/wood/wardrobe_balloons.png", "ascent": 13, "height": 222, "chars": ["\ue347"]},
+    {"type": "bitmap", "file": "menu/wood/towns_big.png", "ascent": 13, "height": 186, "chars": ["\ue348"]},
+    {"type": "bitmap", "file": "menu/wood/skills.png", "ascent": 13, "height": 222, "chars": ["\ue349"]},
+    {"type": "bitmap", "file": "menu/wood/main_menu_skills.png", "ascent": 13, "height": 222, "chars": ["\ue34a"]}
   ]
 }
