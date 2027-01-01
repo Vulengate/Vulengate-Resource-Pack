@@ -231,6 +231,8 @@
     {"type": "bitmap", "file": "menu/wood/join_search.png", "ascent": 13, "height": 222, "chars": ["\ue354"]},
     {"type": "bitmap", "file": "menu/wood/join_chosen.png", "ascent": 13, "height": 222, "chars": ["\ue355"]},
     {"type": "bitmap", "file": "menu/wood/tags_group_2.png", "ascent": 13, "height": 222, "chars": ["\ue356"]},
-    {"type": "bitmap", "file": "menu/wood/tags_search_2.png", "ascent": 13, "height": 222, "chars": ["\ue357"]}
+    {"type": "bitmap", "file": "menu/wood/tags_search_2.png", "ascent": 13, "height": 222, "chars": ["\ue357"]},
+    {"type": "bitmap", "file": "menu/wood/clue_scrolls.png", "ascent": 13, "height": 168, "chars": ["\ue358"]},
+    {"type": "bitmap", "file": "menu/main_menu_gifts.png", "ascent": 13, "height": 222, "chars": ["\ue359"]}
   ]
 }
