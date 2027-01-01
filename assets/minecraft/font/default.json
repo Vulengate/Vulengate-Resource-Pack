@@ -233,6 +233,18 @@
     {"type": "bitmap", "file": "menu/wood/tags_group_2.png", "ascent": 13, "height": 222, "chars": ["\ue356"]},
     {"type": "bitmap", "file": "menu/wood/tags_search_2.png", "ascent": 13, "height": 222, "chars": ["\ue357"]},
     {"type": "bitmap", "file": "menu/wood/clue_scrolls.png", "ascent": 13, "height": 168, "chars": ["\ue358"]},
-    {"type": "bitmap", "file": "menu/main_menu_gifts.png", "ascent": 13, "height": 222, "chars": ["\ue359"]}
+    {"type": "bitmap", "file": "menu/main_menu_gifts.png", "ascent": 13, "height": 222, "chars": ["\ue359"]},
+    {"type": "bitmap", "file": "menu/wood/auction_main.png", "ascent": 13, "height": 222, "chars": ["\ue35a"]},
+    {"type": "bitmap", "file": "menu/wood/auction_categories.png", "ascent": 13, "height": 222, "chars": ["\ue35b"]},
+    {"type": "bitmap", "file": "menu/wood/auction_mine.png", "ascent": 13, "height": 222, "chars": ["\ue35c"]},
+    {"type": "bitmap", "file": "menu/wood/auction_bought.png", "ascent": 13, "height": 222, "chars": ["\ue35d"]},
+    {"type": "bitmap", "file": "menu/wood/auction_expired.png", "ascent": 13, "height": 222, "chars": ["\ue35e"]},
+    {"type": "bitmap", "file": "menu/wood/auction_history.png", "ascent": 13, "height": 222, "chars": ["\ue35f"]},
+    {"type": "bitmap", "file": "menu/wood/auction_shulker.png", "ascent": 13, "height": 222, "chars": ["\ue360"]},
+    {"type": "bitmap", "file": "menu/wood/auction_buy.png", "ascent": 13, "height": 168, "chars": ["\ue361"]},
+    {"type": "bitmap", "file": "menu/wood/auction_remove.png", "ascent": 13, "height": 168, "chars": ["\ue362"]},
+    {"type": "bitmap", "file": "menu/wood/auction_buy_all.png", "ascent": 13, "height": 222, "chars": ["\ue363"]},
+    {"type": "bitmap", "file": "menu/wood/auction_remove_all.png", "ascent": 13, "height": 222, "chars": ["\ue364"]},
+    {"type": "bitmap", "file": "menu/wood/auction_sell.png", "ascent": 13, "height": 222, "chars": ["\ue365"]}
   ]
 }
