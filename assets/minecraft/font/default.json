@@ -188,6 +188,14 @@
     {"type": "bitmap", "file": "menu/wood/wardrobe_balloons.png", "ascent": 13, "height": 222, "chars": ["\ue347"]},
     {"type": "bitmap", "file": "menu/wood/towns_big.png", "ascent": 13, "height": 186, "chars": ["\ue348"]},
     {"type": "bitmap", "file": "menu/wood/skills.png", "ascent": 13, "height": 222, "chars": ["\ue349"]},
-    {"type": "bitmap", "file": "menu/wood/main_menu_skills.png", "ascent": 13, "height": 222, "chars": ["\ue34a"]}
+    {"type": "bitmap", "file": "menu/wood/main_menu_skills.png", "ascent": 13, "height": 222, "chars": ["\ue34a"]},
+    {"type": "bitmap", "file": "menu/wood/tags_all.png", "ascent": 13, "height": 222, "chars": ["\ue34b"]},
+    {"type": "bitmap", "file": "menu/wood/tags_ranks.png", "ascent": 13, "height": 222, "chars": ["\ue34c"]},
+    {"type": "bitmap", "file": "menu/wood/tags_crates.png", "ascent": 13, "height": 222, "chars": ["\ue34d"]},
+    {"type": "bitmap", "file": "menu/wood/tags_bosses.png", "ascent": 13, "height": 222, "chars": ["\ue34e"]},
+    {"type": "bitmap", "file": "menu/wood/tags_pass.png", "ascent": 13, "height": 222, "chars": ["\ue34f"]},
+    {"type": "bitmap", "file": "menu/wood/tags_sales.png", "ascent": 13, "height": 222, "chars": ["\ue350"]},
+    {"type": "bitmap", "file": "menu/wood/tags_other.png", "ascent": 13, "height": 222, "chars": ["\ue351"]},
+    {"type": "bitmap", "file": "menu/wood/tags_search.png", "ascent": 13, "height": 222, "chars": ["\ue352"]}
   ]
 }
