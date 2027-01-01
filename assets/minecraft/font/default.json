@@ -226,6 +226,11 @@
     {"type": "bitmap", "file": "menu/wood/tags_pass.png", "ascent": 13, "height": 222, "chars": ["\ue34f"]},
     {"type": "bitmap", "file": "menu/wood/tags_sales.png", "ascent": 13, "height": 222, "chars": ["\ue350"]},
     {"type": "bitmap", "file": "menu/wood/tags_other.png", "ascent": 13, "height": 222, "chars": ["\ue351"]},
-    {"type": "bitmap", "file": "menu/wood/tags_search.png", "ascent": 13, "height": 222, "chars": ["\ue352"]}
+    {"type": "bitmap", "file": "menu/wood/tags_search.png", "ascent": 13, "height": 222, "chars": ["\ue352"]},
+    {"type": "bitmap", "file": "menu/wood/join_group.png", "ascent": 13, "height": 222, "chars": ["\ue353"]},
+    {"type": "bitmap", "file": "menu/wood/join_search.png", "ascent": 13, "height": 222, "chars": ["\ue354"]},
+    {"type": "bitmap", "file": "menu/wood/join_chosen.png", "ascent": 13, "height": 222, "chars": ["\ue355"]},
+    {"type": "bitmap", "file": "menu/wood/tags_group_2.png", "ascent": 13, "height": 222, "chars": ["\ue356"]},
+    {"type": "bitmap", "file": "menu/wood/tags_search_2.png", "ascent": 13, "height": 222, "chars": ["\ue357"]}
   ]
 }
